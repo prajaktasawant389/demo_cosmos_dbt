@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "dag_id": "dag_jaffle_shop_customers",
+      "models": ["customers"],
+      "dbt_project_path": "/usr/local/airflow/dbt/jaffle_shop",
+      "schedule": "@daily",
+      "profile_name": "dbt_snowflake_profile",
+      "target_name": "dev",
+      "profiles_yml_path": "/home/astro/.dbt/profiles.yml"
+    }
+  ]
+}

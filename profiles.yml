@@ -1,0 +1,13 @@
+dbt_snowflake_profile:
+  outputs:
+    dev:
+      account: XFB43271
+      database: dbt_demo
+      password: Sanketpyt@2025
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: sanketpyt
+      warehouse: compute_wh
+  target: dev
